@@ -7,7 +7,7 @@ Port of Worms Forts: Under Siege (PS2) for PSVita through a custom static recomp
 ## Features
 
 - 960x544 internal resolution with MSAA 4x.
-- 30 FPS gameplay.
+- Up to 60 FPS gameplay with optional framelock at 30 FPS (Disabled by default).
 - True widescreen support (Enabled by default).
 - Possibility to invert Y axis, separately for the first person view (`Invert Y Axis (Aim)`) and the third person camera (`Invert Y Axis (Movement)`).
 - Possibility to disable the rear touchpad for those having ghost inputs with it.
@@ -28,6 +28,10 @@ Port of Worms Forts: Under Siege (PS2) for PSVita through a custom static recomp
   - Copy the resulting `movies` folder in `ux0:data/wormsforts`.
 
 ## Changelog
+
+### v.1.1
+
+- Unlocked framerate with frame interpolation. Defaults to uncapped framerate, optional 30 FPS lock available.
 
 ### v.1.0
 
